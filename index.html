@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pineapple Counting Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+
+</head>
+<body>
+
+<div class="header">
+
+    <h1>PINEAPPLE COUNTING SYSTEM</h1>
+
+    <div class="header-right">
+
+        <div class="device-panel">
+
+            <span>DEVICE</span>
+
+            <span id="deviceStatus"
+                  class="online-indicator">
+
+                ONLINE
+
+            </span>
+
+        </div>
+
+        <div id="clock"></div>
+
+    </div>
+
+</div>
+
+<div class="grid">
+
+    <div class="card">
+        <div class="line-title">LINE 1</div>
+        <div id="LINE1" class="count">0</div>
+        <div id="LINE1_TIME" class="time">-</div>
+    </div>
+
+    <div class="card">
+        <div class="line-title">LINE 2</div>
+        <div id="LINE2" class="count">0</div>
+        <div id="LINE2_TIME" class="time">-</div>
+    </div>
+
+    <div class="card">
+        <div class="line-title">LINE 3</div>
+        <div id="LINE3" class="count">0</div>
+        <div id="LINE3_TIME" class="time">-</div>
+    </div>
+
+    <div class="card">
+        <div class="line-title">LINE 4</div>
+        <div id="LINE4" class="count">0</div>
+        <div id="LINE4_TIME" class="time">-</div>
+    </div>
+
+    <div class="card">
+        <div class="line-title">LINE 5</div>
+        <div id="LINE5" class="count">0</div>
+        <div id="LINE5_TIME" class="time">-</div>
+    </div>
+
+    <div class="card">
+        <div class="line-title">LINE 6</div>
+        <div id="LINE6" class="count">0</div>
+        <div id="LINE6_TIME" class="time">-</div>
+    </div>
+
+    <div class="card">
+        <div class="line-title">LINE 7</div>
+        <div id="LINE7" class="count">0</div>
+        <div id="LINE7_TIME" class="time">-</div>
+    </div>
+
+    <div class="card">
+        <div class="line-title">LINE 8</div>
+        <div id="LINE8" class="count">0</div>
+        <div id="LINE8_TIME" class="time">-</div>
+    </div>
+
+</div>
+
+<div class="footer">
+
+    <div class="total">
+
+        TOTAL :
+        <span id="TOTAL">0</span>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
